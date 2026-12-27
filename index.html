@@ -1,24 +1,54 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SILYANE ⵣ</title>
-  <style>
-    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif;text-align:center;color:#faf6ee;background:linear-gradient(160deg,#0b2e22,#14110f)}
-    main{padding:30px}
-    .logo{width:130px;height:130px;margin:auto;border:3px solid #d9a441;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:70px;color:#d9a441;box-shadow:0 0 40px #d9a44155}
-    h1{letter-spacing:8px;margin:28px 0 8px}
-    p{opacity:.8;line-height:1.8}
-    a{display:inline-block;margin-top:20px;padding:14px 34px;border-radius:40px;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);color:#fff;text-decoration:none;font-weight:bold}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILYANE ⵣ</title>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:sans-serif;background:#0d1512;color:#faf6ee;line-height:1.8;text-align:center}
+nav{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#0d1512ee;border-bottom:1px solid #d9a44133}
+nav b{color:#d9a441;letter-spacing:3px}
+nav a{color:#faf6ee;text-decoration:none;margin-inline-start:14px;font-size:14px}
+section{padding:70px 22px;max-width:700px;margin:auto;scroll-margin-top:50px}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;animation:up 1s}
+.logo{width:130px;height:130px;margin:auto;border:3px solid #d9a441;border-radius:50%;font-size:70px;line-height:125px;color:#d9a441;animation:glow 3s infinite}
+h1{font-size:40px;letter-spacing:8px;margin:24px 0 0}
+h2{color:#d9a441}
+.btn{display:inline-block;margin:20px auto 0;padding:12px 32px;border-radius:40px;background:#d9a441;color:#0d1512;text-decoration:none;font-weight:bold}
+.card{background:#15231e;border:1px solid #d9a44133;border-radius:18px;padding:20px;margin:14px 0}
+footer{padding:24px;opacity:.6;font-size:13px}
+@keyframes glow{50%{box-shadow:0 0 50px #d9a44188}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+</style>
 </head>
 <body>
-  <main>
-    <div class="logo">ⵣ</div>
-    <h1 dir="ltr">SILYANE.</h1>
-    <p>أزول، مرحبا بيكم في صفحتي ✨</p>
-    <a href="https://instagram.com/x_silyane_x">تابعني على انستغرام</a>
-  </main>
+<nav>
+<b dir="ltr">SILYANE ⵣ</b>
+<div><a href="#home">الرئيسية</a><a href="#about">عليا</a><a href="#contact">تواصل</a></div>
+</nav>
+
+<section class="hero" id="home">
+<div class="logo">ⵣ</div>
+<h1 dir="ltr">SILYANE.</h1>
+<p>أزول، مرحبا بيكم في عالمي ✨</p>
+<a class="btn" href="#about">اكتشف أكثر</a>
+</section>
+
+<section id="about">
+<h2>شكون أنا</h2>
+<p>أنا SILYANE، وهذا فضائي الخاص على الأنترنت.</p>
+<div class="card">🎨 <b>الإبداع</b><br>نحب الأفكار الجديدة.</div>
+<div class="card">📸 <b>المحتوى</b><br>نشارك لحظاتي على انستغرام.</div>
+<div class="card">🚀 <b>الطموح</b><br>كل يوم نتعلم حاجة جديدة.</div>
+</section>
+
+<section id="contact">
+<h2>تواصل معايا</h2>
+<p>مرحبا بيك في أي وقت.</p>
+<a class="btn" href="https://instagram.com/x_silyane_x">انستغرام</a>
+</section>
+
+<footer>© SILYANE ⵣ</footer>
 </body>
 </html>
